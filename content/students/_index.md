@@ -11,10 +11,9 @@ header:
 <br>
 <h2><b>PhD Students</b></h2>
 <ul>
-<li style="margin-bottom: 0.7em;"><span2><b>Haiman Guo</b></span2> <span style="color: #606872;">(2026 Fall - Present)</span><br><span style="font-size: 0.88em; color: #747c86;">M.S. Johns Hopkins University; B.S. South China University of Technology</span></li>
+<li style="margin-bottom: 0.7em;"><span2><b>Yanchen Mu</b></span2> <span style="color: #606872;">(2026 Fall - Present)</span><br><span style="font-size: 0.88em; color: #747c86;">M.S. Peking University; B.S. Xi'an Jiaotong University</span></li>
 <li style="margin-bottom: 0.7em;"><span2><b>Junyi Zeng</b></span2> <span style="color: #606872;">(2026 Fall - Present)</span><br><span style="font-size: 0.88em; color: #747c86;">B.S. Sichuan University</span></li>
-<li style="margin-bottom: 0.7em;"><span2><b>Yanchen Mu</b></span2> <span style="color: #606872;">(2026 Fall - Present; co-supervised by Prof. <a href="https://qingbiaoli.github.io/">Qingbiao Li</a>)</span><br><span style="font-size: 0.88em; color: #747c86;">M.S. Peking University; B.S. Xi'an Jiaotong University</span></li>
-<li style="margin-bottom: 0.7em;"><span2><b>Ruipeng Ma</b></span2> <span style="color: #606872;">(2026 Fall - Present; co-supervised by Prof. <a href="https://www.sfu.ca/~jiel/">Jie Liang</a>)</span><br><span style="font-size: 0.88em; color: #747c86;">M.S. University of Electronic Science and Technology of China; B.S. Henan University; 3 * National Scholarships</span></li>
+<li style="margin-bottom: 0.7em;"><span2><b>Ruipeng Ma</b></span2> <span style="color: #606872;">(2026 Fall - Present)</span><br><span style="font-size: 0.88em; color: #747c86;">M.S. University of Electronic Science and Technology of China; B.S. Henan University; 3 * National Scholarships</span></li>
 </ul>
 
 <br>
